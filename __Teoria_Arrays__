@@ -1,0 +1,42 @@
+/*
+Los arrays o arreglos nos permiten almacenar múltiples datos de
+diferentes tipos. Se distinguen por utilizar [] y dentro de los corchetes se definen los datos.
+
+Vamos a listar los métodos más usados de los arrays:
+
+    ● array.push: Nos permite agregar un elemento nuevo al final de la lista.
+
+    ● array.pop: Elimina el último elemento de un array y lo devuelve.
+
+    ● array.shift: Elimina el primer elemento de un array.
+
+    ● array.unshift: Agrega uno o más elementos al principio del array.
+
+    ● array.splice: Permite cambiar el contenido del array
+        eliminando, reemplazando o agregando elementos.
+
+    ● array.slice: Devuelve una copia de una parte del array en un
+        nuevo array, sin modificar el original.
+
+    ● array.foreach: Nos permite ejecutar una función por cada
+        elemento del array. Se utiliza comúnmente para mostrar los
+        datos individualmente de cada elemento.
+        const array = ["Hola", 123, true, "Mundo"];
+        10 www.davinci.edu.ar
+
+    ● array.map: Crea un nuevo array aplicando una función a cada
+        elemento individualmente.
+
+    ● array.filter: Crea un nuevo array con los elementos que
+        cumplan con una condición por la función proporcionada.
+
+    ● array.reduce: Sirve para hacer acumuladores o para calcular promedios.
+
+    ● array.find: Devuelve el primer elemento que coincide con un criterio de búsqueda.
+
+    ● array.includes: Devuelve booleano si el array incluye un elemento determinado.
+    
+    ● array.sort: Ordena los elementos del array modificando el original.
+
+    ● array.findIndex: Nos devuelve el número del índice del elemento.
+*/

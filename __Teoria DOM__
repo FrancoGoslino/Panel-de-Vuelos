@@ -1,0 +1,72 @@
+                                Introducción al DOM         ¿Qué es?
+    
+    El DOM (Document Object Model) es una representación en forma de
+    árbol de un documento HTML. Cada elemento de HTML se convierte en un nodo dentro del árbol DOM.
+    El DOM nos ofrece un objeto global llamado document que nos permite obtener y modificar 
+    elementos del documento HTML como necesitemos.
+
+    También podemos agregar escuchadores (listeners) de eventos, que
+    nos permite agregar animaciones o interacciones más avanzadas en un sitio web.
+    
+    A partir del DOM:
+        ● Se pueden modificar atributos de los elementos(como clases o ids).
+        ● Crear o eliminar los elementos del DOM.
+        ● Estiliza elementos, trabajando directamente con CSS.
+        ● Introducir elementos dentro de otros, creados desde JavaScript.
+    
+    
+                                Manipulación del DOM
+    
+    Este objeto llamado document provee varios métodos para que podamos manipular el DOM.
+    
+    Podríamos decir que trabajar con el DOM requiere de dos pasos:
+        ● Obtener el elemento.
+        ● Modificar el elemento.
+    
+                    Obtener el elemento
+    
+    Para poder obtener elementos dentro del DOM, podemos utilizar uno de los siguientes métodos:
+        ● getElementById: Nos permite obtener elementos por su id.
+        ● getElementsByClassName: Obtiene uno o más elementos que
+    coincidan con el nombre de clase.
+        ● getElementsByTagName: Obtiene uno o más elementos que
+    coincidan con el nombre de la etiqueta.
+    5 www.davinci.edu.ar
+        ● querySelector: Nos permite obtener el primer elemento que
+    coincida con la etiqueta, nombre de clase o id.
+        ● querySelectorAll: Nos permite obtener todos los elementos que
+    coincidan con la etiqueta o nombre de clase.
+    
+    El más utilizado es getElementById, pero cualquiera de estos
+    elementos se pueden utilizar tranquilamente, siempre y cuando
+    cumpla con lo que quieras hacer dentro del DOM.
+
+    <p id="texto">Texto en <strong>negrita</strong> y <em>cursiva</em>.</p>
+
+    // main.js
+    const texto = document.getElementById("texto");
+    console.log(texto)
+
+                     Modificar el elemento
+
+    Una vez tenemos seleccionado el elemento con JavaScript, podemos
+    acceder a sus propiedades.
+
+    Algunas de sus propiedades son:
+        ● innerText: Se refiere al texto que tiene internamente el
+        elemento.
+        ● innerHTML: Se puede modificar directamente el HTML interno
+        del elemento.
+        ● className: Nombre de la clase.
+    // index.html
+    <p id="texto">Texto en <strong>negrita</strong> y <em>cursiva</em>.</p>
+    // main.js
+    const texto = document.getElementById("texto");
+    console.log(texto)
+
+        ● classList: Es una lista de clases que se pueden modificar con
+        sus propios métodos (add, remove, etc).
+        ● setAttribute, getAttribute, removeAttribute: Permite modificar
+        los atributos de un elemento.
+        ● addEventlLstener, removeEventListener: Permite modificar los
+        “escuchadores” de eventos.

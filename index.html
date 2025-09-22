@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>index</title>
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+
+  <body>
+     <H1>LISTA DE FRUTAS</H1>
+  <input type="text" id="input_item" placeholder="Ingrese item" />
+  <button id="btn_item">Agregar</button>
+
+ 
+  <ul id="lista_items">
+    <!-- Los ítems se agregarán acá -->
+  </ul>
+  
+  <H1>CALCULADORA</H1>
+  <button id="btn_clear">Limpiar</button>
+  <div>
+  <input type="text" id="input_num1" placeholder="Ingrese un numero" />
+  <input type="text" id="input_num2" placeholder="Ingrese un número" />
+  <button id="btn_sumar">Sumar</button>
+  <button id="btn_restar">Restar</button>
+  <button id="btn_multiplicar">Multiplicar</button>
+  <button id="btn_dividir">Dividir</button>
+  </div>
+  <div>
+    <p id="resultado"> El resultado es:  </p>  
+  </div>
+
+  <div id="div_3">
+    <H1>HELADOS</H1>
+      
+    <ul id="Lista_helados" type="checkbox">
+      
+      <!-- local storage 
+      Los ítems se agregan acá -->
+
+    </ul><button id="btn_cargar_gustos">Guardar gustos</button>
+      <button id="btn_limpiar">Borrar</button>
+      <div id="mensaje_seleccion"></div>
+  </div>
+<p>Nota: Hasta aca esta con el script en clase4.js. Despues se utiliza el script calse5.js</p>
+
+<div class="container mt-4">
+  <h2 class="text-center mb-3">TURNERO ONLINE</h2>
+  <table class="table table-bordered table-hover table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th scope="col">Número de caja</th>
+        <th scope="col">Cajera/o</th>
+        <th scope="col">Cliente atendiendo</th>
+      </tr>
+    </thead>
+    <tbody id="cuerpo_tabla_cajas">
+      <!-- Las filas se agregan dinámicamente -->
+    </tbody>
+  </table>
+  <div class="text-center">
+    <button class="btn btn-primary " onclick="atenderCliente()">Atender clientes</button>
+  </div>
+
+  <table class="table table-bordered table-hover table-striped">
+    <thead class="table-dark">
+    <tr>
+      <th scope="col">Número atención</th>
+      <th scope="col">Nombre y apellido</th>
+      <th scope="col">Estado</th>
+
+    </tr>
+  </thead>
+  <tbody id="cuerpo_tabla_clientes">
+    <!-- Los clientes se agregarán acá -->
+  </tbody>
+</table>
+</div>
+
+</body>
+<script src="./clase5.js"></script>
+</html>
